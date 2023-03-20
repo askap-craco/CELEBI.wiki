@@ -1,4 +1,3 @@
-# [beamform](https://github.com/askap-craco/CELEBI/tree/main/beamform)
 This directory contains code files related to beamforming and obtaining high time-resolution data products
 
 ### [.deripple_coeffs/ADE_R6_OSFIR.mat](https://github.com/askap-craco/CELEBI/blob/main/beamform/.deripple_coeffs/ADE_R6_OSFIR.mat)
