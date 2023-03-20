@@ -1,5 +1,3 @@
-# Overview
-
 This page contains an abridged overview of CELEBI's code and how it fits together. For a full technical description, see [Scott et al. (2023)](https://arxiv.org/abs/2301.13484).
 
 CELEBI operates on voltages containing Fast Radio Bursts (FRBs) captured in ASKAP antennas. For each FRB, there are three sets of voltages: the FRB itself, a "flux" calibrator, and a polarisation calibrator. CELEBI correlates these data to produce visibilities and perform interferometric imaging and localisation of the FRB, and inverts ASKAP's polyphase filterbank to produce polarimetric FRB data at ~3 ns time resolution.
