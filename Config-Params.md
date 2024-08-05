@@ -33,3 +33,5 @@ CELEBI has _Very large number_ of parameters that operate the many different pro
 `params.polcal_ellipse`
 
 ## [APPLY POLCAL](https://github.com/askap-craco/CELEBI/wiki/POLCAL)
+
+`params.polcal_fast`
