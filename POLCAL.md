@@ -31,7 +31,7 @@ Main script used to derive proper polarisation calibration solutions by testing 
 
 `params.polcal_guard = 0.1` - Width in phase units (from [0 - 1]) between on-pulse boxcar and off-pulse boxcar.
 
-`params.polcal_chanflag = ""` - String of flagged channels (in MHz).
+`params.polcal_chanflag = ""` - String of flagged channels (in MHz). E.g `800,850` or can specify a range `800:900` or a combination of both.
 
 `params.polcal_cpus = 1` - Number of cpus i.e. walkers for polcal fitting.
 
