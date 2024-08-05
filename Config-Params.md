@@ -1,7 +1,7 @@
 CELEBI has _Very large number_ of parameters that operate the many different process in the pipeline. The follow is the raw list of parameters that are recognised by CELEBI, good luck...
 
 
-## [POLCAL](https://github.com/askap-craco/CELEBI/wiki/Config-Params/POLCAL) 
+## [POLCAL](https://github.com/askap-craco/CELEBI/wiki/POLCAL) 
 `params.centre_freq_polcal`
 
 `params.polcal_pa0`
@@ -32,4 +32,4 @@ CELEBI has _Very large number_ of parameters that operate the many different pro
 
 `params.polcal_ellipse`
 
-## [APPLY POLCAL](https://github.com/askap-craco/CELEBI/wiki/Config-Params/POLCAL)
+## [APPLY POLCAL](https://github.com/askap-craco/CELEBI/wiki/POLCAL)
