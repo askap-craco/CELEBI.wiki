@@ -3,7 +3,7 @@ CELEBI has _Very large number_ of parameters that operate the many different pro
 
 ## POLCAL 
 `params.centre_freq_polcal`
-
+[`params.centre_freq_polcal`](https://github.com/askap-craco/CELEBI/wiki/beamform)
 `params.polcal_pa0`
 
 `params.polcal_f0`
