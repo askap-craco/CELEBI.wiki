@@ -40,4 +40,11 @@ Main script used to derive proper polarisation calibration solutions by testing 
 `params.polcal_ellipse = False` - Toggle ellipticity angle fitting (elliptical polarisation).
 
 
+
+## APPLY POLCAL
+`apply_polcal.py -options`
+
+Script to apply polcal solutions to the High time resolution X and Y products of FRB.
+
+`params.polcal_fast = True` - Toggle if you want to make this process go fast. Depreciated given recent updates to beamforming pipeline.
  
