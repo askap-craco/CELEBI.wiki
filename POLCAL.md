@@ -21,23 +21,23 @@ Main script used to derive proper polarisation calibration solutions by testing 
 
 `params.polcal_priors` - Yaml file of priors used for polcal.
 
-`params.polcal_peak_w` - Width in samples of boxcar taken across average pulse profile of pol calibrator centered at peak.
+`params.polcal_peak_w = 0` - Width in samples of boxcar taken across average pulse profile of pol calibrator centered at peak.
 
-`params.polcal_rms_w` - Width in samples of boxcar taken off-pulse to estimate RMS noise.
+`params.polcal_rms_w = 40` - Width in samples of boxcar taken off-pulse to estimate RMS noise.
 
-`params.polcal_tN` - Number of samples to average over.
+`params.polcal_tN = 100` - Number of samples to average over.
 
-`params.polcal_fN` - Number of channels to average over.
+`params.polcal_fN = 1` - Number of channels to average over.
 
-`params.polcal_guard` - Width in ms between on-pulse boxcar and off-pulse boxcar.
+`params.polcal_guard = 0.1` - Width in phase units (from [0 - 1]) between on-pulse boxcar and off-pulse boxcar.
 
-`params.polcal_chanflag` - String of flagged channels (in MHz).
+`params.polcal_chanflag = ""` - String of flagged channels (in MHz).
 
-`params.polcal_cpus` - Number of cpus i.e. walkers for polcal fitting.
+`params.polcal_cpus = 1` - Number of cpus i.e. walkers for polcal fitting.
 
-`params.polcal_live` - Number of live steps in fitting.
+`params.polcal_live = 1000` - Number of live steps in fitting.
 
-`params.polcal_ellipse` - Toggle ellipticity angle fitting (elliptical polarisation).
+`params.polcal_ellipse = False` - Toggle ellipticity angle fitting (elliptical polarisation).
 
 
  
