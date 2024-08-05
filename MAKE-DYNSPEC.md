@@ -15,8 +15,11 @@ Script used for making dynamic spectra. This script is used for both the pol cal
 ### Parameters (`FRB`)
 
 `params.frb_dynspec_sigma` - Sigma threshold used for finding bounds of pulse during baseline correction.
+
 `params.frb_dynspec_guard` - Width in ms between bounds of pulse and off pulse region used for estimating baseline correction.
+
 `params.frb_dynspec_tN = 50` - Number of samples to average when estimating baseline correction and bounds of pulse, good to be a large number.
+
 `params.frb_baseline` - Width in ms of off-pulse region to estimate baseline correction.
 `params`
 
