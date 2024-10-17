@@ -24,11 +24,13 @@ To use CELEBI, first make sure nextflow is installed. On Ozstar/NT you can simpl
 
 ### Modular CELEBI
 
-A full CELEBI run may look something like this:
+CELEBI can perform the following processes:
 
-1. Localise FRB to sub-arcsecond precision `--makeimage`\
-2. Beamform Antenna voltages and coherently dedisperse to obtain High time resolution (HTR) polarimetry `--beamform`\
-3. Structure maximisation to optimise Despersion Measure (DM) `--shrine`\
-4. Matched filter imaging to optimise localisation precision `mfimage`
+1. `--makeimage` Localise FRB to sub-arcsecond precision
+2. `--beamform` Beamform Antenna voltages and coherently dedisperse to obtain High time resolution (HTR) polarimetry
+3. `--shrine` Structure maximisation to optimise Dispersion Measure (DM)
+4. `--mfimage` Matched filter imaging to optimise localisation precision
 
-CELEBI is a modular pipeline. We can specify what main processes we want to perform as outline above. For example we can just perform arc-second localisation by just specifying `--makeimage`. Or with the advent of CRACO FRBs with improved precision, we can go straight to beamforming by just specifing `--beamform`. We can perform these processes in any order!
+CELEBI is a modular pipeline. We can specify what main processes we want to perform as outline above. For example we can just perform arc-second localisation by just specifying `--makeimage`. Or with the advent of CRACO FRBs with improved precision, we can go straight to beamforming by just specifing `--beamform`. We can perform these processes in any order! The full list of CELEBI options can be found [here]().
+
+## CELEBI outputs - Looking at data
