@@ -34,3 +34,21 @@ CELEBI can perform the following processes:
 CELEBI is a modular pipeline. We can specify what main processes we want to perform as outline above. For example we can just perform arc-second localisation by just specifying `--makeimage`. Or with the advent of CRACO FRBs with improved precision, we can go straight to beamforming by just specifing `--beamform`. We can perform these processes in any order! The full list of CELEBI options can be found [here]().
 
 ## CELEBI outputs - Looking at data
+
+In CELEBI, an output directory is specified to store all the processed FRB data, files and plots. on Ozstar/NT in oz313 the output directories exist in `/fred/oz313/processing/output`. The following image shows the contents of a typical FRB output directory.
+
+![image](https://github.com/user-attachments/assets/cc64d9ae-ae99-485a-b630-d7f00fc71a4c)
+
+`*_summary.txt` - is a summary file that compiles all the important information about the FRB into a single `.txt` document\
+`binconfigs`- stores all the files used for correlation\
+`field` - stores all the data/files created when imaging the field of the FRB\
+`finder` - stores all the data/files created when initially imaging the FRB\
+`fluxcal` - stores all the data/files created when processing the flux calibrator\
+`htr` - stores all the data/files created when beamforming the data, such as HTR data\
+`loadfits` - stores all the fits files\
+`mf` - stores all the data/files created when applying a matched filter to the FRB image\
+`polcal` - stores all the data/files created when processing and applying the polarisation calibrator\
+`position` - stores all the data/files created when solving for and applying RACS astrometric corrections\
+`shrine` - stores all the data/files created when performing structure maximisation on the dispersion measure.
+
+
