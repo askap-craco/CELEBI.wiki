@@ -2,6 +2,33 @@
 
 [CELEBI](https://www.sciencedirect.com/science/article/pii/S2213133723000392) is an automated data processing pipeline for producing sub-arcsecond precision localisations and high-time resolution polarimetric measurements of fast radio bursts (FRBs) from voltages obtained with the Australian Square Kilometre Array Pathfinder (ASKAP).
 
+## Config Files
+
+CELEBI is a [nextflow](https://www.nextflow.io/) based pipeline which requires a config script to process an FRB. For each FRB, a config file needs to be created to store all the CELEBI parameters. On Ozstar/NT supercomputer in oz313 group we can easily create an config file using the writeconfig.sh script.
+
+`writeconfig.sh 220610`
+
+Where `220610` is the FRB number, e.g. `220610` for FRB 220610. This will create a config file called `220610.config` that holds default CELEBI parameter values. A complete list of config parameters can be found [here](https://github.com/askap-craco/CELEBI/wiki/Config-Params), the most important parameters will be explicitly defined in your newly made config file. 
+
 ## Using CELEBI
 
-CELEBI is a [nextflow](https://www.nextflow.io/) based pipeline which requires a config script to process an FRB. 
+To use CELEBI, first make sure nextflow is installed. On Ozstar/NT you can simply `ml nextflow`. You can start a CELEBI run by envoking the following command:
+
+`nextflow <CELEBI dir>/pipelines/main.nf --makeimage --beamform -c <config dir>/220610.config -w <work dir>/220610 > frb220610.out`
+
+`main.nf` is the main nextflow script\
+`--makeimage --beamform` are `--options` for what kind of processing you want to do on the FRB\
+`-c` specifies what config file you want to use, in this case `220610.config`\
+`-w` specifies where you want to store all the files that are created during processing\
+`> frb220610.out` specifies to log everything to a text file that can be easily read for debugging.
+
+### Modular CELEBI
+
+A full CELEBI run may look something like this:
+
+1. Localise FRB to sub-arcsecond precision `--makeimage`\
+2. Beamform Antenna voltages and coherently dedisperse to obtain High time resolution (HTR) polarimetry `--beamform`\
+3. Structure maximisation to optimise Despersion Measure (DM) `--shrine`\
+4. Matched filter imaging to optimise localisation precision `mfimage`
+
+CELEBI is a modular pipeline. We can specify what main processes we want to perform as outline above. For example we can just perform arc-second localisation by just specifying `--makeimage`. Or with the advent of CRACO FRBs with improved precision, we can go straight to beamforming by just specifing `--beamform`. We can perform these processes in any order!
