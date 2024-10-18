@@ -35,3 +35,23 @@ CELEBI has _Very large number_ of parameters that operate the many different pro
 ## [APPLY POLCAL](https://github.com/askap-craco/CELEBI/wiki/POLCAL)
 
 `params.polcal_fast`
+
+## [Matched Filter correlation]()
+
+`params.mf_thres`
+
+`params.mf_tN`
+
+`params.mf_rms_w`
+
+`params.mf_rms_g`
+
+`params.mf_rfi_w`
+
+`params.mf_rfi_g`
+
+## [Matched Filter imaging]()
+
+`params.mfimagesize`
+
+`params.mfpixelsize`
