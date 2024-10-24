@@ -36,7 +36,7 @@ CELEBI has _Very large number_ of parameters that operate the many different pro
 
 `params.polcal_fast`
 
-## [Matched Filter correlation]()
+## [Matched Filter correlation](https://github.com/askap-craco/CELEBI/wiki/Matched-Filter-imaging)
 
 `params.mf_thres`
 
@@ -50,7 +50,7 @@ CELEBI has _Very large number_ of parameters that operate the many different pro
 
 `params.mf_rfi_g`
 
-## [Matched Filter imaging]()
+## [Matched Filter imaging](https://github.com/askap-craco/CELEBI/wiki/Matched-Filter-imaging)
 
 `params.mfimagesize`
 
