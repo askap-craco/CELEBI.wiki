@@ -55,3 +55,38 @@ CELEBI has _Very large number_ of parameters that operate the many different pro
 `params.mfimagesize`
 
 `params.mfpixelsize`
+
+## [Plotting]()
+
+`params.plot_mosaic_t_list`
+
+## [Shrine - DM Structure maximisation]()
+
+`params.dm_low`
+
+`params.dm_high`
+
+`params.dm_step`
+
+`params.timescale`
+
+`params.force_kc`
+
+`params.do_vary_kc`
+
+`params.do_sn`
+
+`params.do_uncertainty_min`
+
+`params.dm_count`
+
+## [Beamforming]()
+
+`params.longdata`
+
+`params.frb_crop_width_s`
+
+`params.polcal_crop_width_s`
+
+`params.bform_autoflag`
+
