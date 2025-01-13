@@ -50,6 +50,10 @@ CELEBI has _Very large number_ of parameters that operate the many different pro
 
 `params.mf_rfi_g`
 
+`params.mf_fw`
+
+`params.mf_tw`
+
 ## [Matched Filter imaging](https://github.com/askap-craco/CELEBI/wiki/Matched-Filter-imaging)
 
 `params.mfimagesize`
