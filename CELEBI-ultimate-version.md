@@ -11,7 +11,7 @@ A detailed description of all parameters will be included here later (hopefully)
 
 ## Running the pipeline
 
-To run CELEBI, ssh to the OzStar/NT head node, cd to /fred/oz313/processing/, load the NextFlow module (ml nextflow) and use the following command:
+To run CELEBI, ssh to the OzStar/NT head node, cd to /fred/oz313/processing/, load the NextFlow module (`ml nextflow`) and use the following command:
 
 `nextflow [CELEBI_ultimate dir]/pipelines/main.nf --[option] -c [config file] -w [work dir] > [log file]`
 
