@@ -51,7 +51,11 @@ The basic processing steps can be run individually provided that the required in
 13. Plot FRB dynamic specs ( `--plotfrb` ): Requires outputs from Steps 11 (unless `params.nopolcal=true`) and 12.
 
 14. Estimate structure maximizing DM ( `--shrine` ): Requires outputs from Step 13.
-15. Matched-filter imaging ( `--mfimage` ): Requires outputs from Steps 1, 8 and 13. 
+
+15. Matched-filter imaging ( `--mfimage` ): Requires outputs from Steps 1, 8 and 13.
+16. FRB position from MF imaging ( `--mfpos` ): Requires outputs from Steps 7 and 15. 
+
+17. Search for additional pulses and periodicity ( `--searchpulse` ): Experimental. Requires outputs from Step 13. 
 
 Multiple steps can be run together if the required inputs are already present or generated as outputs of another step(s) in the current run (in which case the other step(s) will wait for the previous one(s) to finish).
 
