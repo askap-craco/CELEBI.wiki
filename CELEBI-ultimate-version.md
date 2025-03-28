@@ -21,13 +21,13 @@ where `--option` is used to run specific processing steps (see the next section)
 
 Using a shell script is recommended to run CELEBI on Ozstar/NT. An example bash script is located at `/fred/oz313/processing/celebi_scripts/run_celebi_ultimate.sh`. To run a single step use the following command with the associated option (see the next section)
 
-`sh run_celebi_ultimate.sh [FRBname] [r/n]  --[option]`
+`sh run_celebi_ultimate.sh [FRBname] [r (optional)]  --[option]`
 
-where the `[r/n]` argument forces “-resume” if it is “r” and does not do anything if it is anything else. 
+where the optional `r` argument forces “-resume”. 
 
 To run multiple steps make sure to include all options within ‘...’, i.e.
 
-`sh run_celebi_ultimate.sh [FRBname] [r/n] ‘--[option1] --[option2] ...’`.
+`sh run_celebi_ultimate.sh [FRBname] [r (optional)] ‘--[option1] --[option2] ...’`.
 
 
 ## Processing steps 
