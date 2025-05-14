@@ -43,7 +43,8 @@ The basic processing steps can be run individually provided that the required in
 6. Image polcal ( `--imgpcal` ): Requires outputs from Steps 1 and 2.
 7. Image field ( `--imgfld` ): Requires outputs from Steps 1 and 3.
 8. Image finder bins ( `--imgfrb` ): Requires outputs from Steps 1 and 4.
-9. Get FRB position ( `--getpos` ): Find offset corrected FRB position. Requires outputs from Steps 7 and 8. 
+9. Get FRB position ( `--getpos` ): Find offset corrected FRB position. Requires outputs from Steps 7 and 8.
+9. Detection beam info (`--findbeaminfo`): Find detection beam information and relative offset. Requires outputs from Steps 7 and 8. 
 
 10. Beamform polcal ( `--beampcal` ): Requires outputs from Steps 1 and 6.
 11. Calculate polcal solutions ( `--calcpcal` ): Requires outputs from Step 10.
