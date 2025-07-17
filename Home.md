@@ -59,4 +59,6 @@ In CELEBI, an output directory is specified to store all the processed FRB data,
 `position` - stores all the data/files created when solving for and applying RACS astrometric corrections\
 `shrine` - stores all the data/files created when performing structure maximisation on the dispersion measure.
 
+## Further processing
+You can dive deeper into the FRB data products using ILEX: https://github.com/tdial2000/ILEX
 
