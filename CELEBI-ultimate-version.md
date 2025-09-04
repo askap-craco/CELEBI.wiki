@@ -56,7 +56,8 @@ The basic processing steps can be run individually provided that the required in
 16. Matched-filter imaging ( `--mfimage` ): Requires outputs from Steps 1, 8 and 14.
 17. FRB position from MF imaging ( `--mfpos` ): Requires outputs from Steps 7 and 16. 
 
-18. Search for additional pulses and periodicity ( `--searchpulse` ): Experimental. Requires outputs from Step 14. 
+18. Search for additional pulses and periodicity ( `--searchpulse` ): Experimental. Requires outputs from Step 14.
+19. Extract zoomed in voltage data around detected pulses ( `--extractpulse` ): Experimental. Requires outputs from Step 18. 
 
 Multiple steps can be run together if the required inputs are already present or generated as outputs of another step(s) in the current run (in which case the other step(s) will wait for the previous one(s) to finish).
 
