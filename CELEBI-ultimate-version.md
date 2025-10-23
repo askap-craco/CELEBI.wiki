@@ -9,6 +9,13 @@ The default values of other parameters are included from various files located a
 A detailed description of all parameters will be included here later (hopefully)! 
 
 
+### Utility scripts 
+
+There are utility scripts that exist (can be found in `/fred/oz313/processing/configs/scripts/`) to help determine the right config parameters.
+
+1. `getcentralfreq.sh` - Get central frequency of observation.
+
+
 ## Running the pipeline
 
 To run CELEBI, ssh to the OzStar/NT head node, cd to /fred/oz313/processing/, load the NextFlow module (`ml nextflow`) and use the following command:
