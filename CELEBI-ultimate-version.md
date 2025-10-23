@@ -24,6 +24,10 @@ To run CELEBI, ssh to the OzStar/NT head node, cd to /fred/oz313/processing/, lo
 
 where `--option` is used to run specific processing steps (see the next section) as well as passing optional configuration parameters (e.g. `--nopolcal`, `--noflag`). 
 
+Ideally, you should use Karol Desnos's custom nextflow version to enable better logging (note that Karol's version of the launch script has a different syntax for running multiple stages of CELEBI):
+
+`sh run_celebi_ultimate_ks.sh -c 190711_ult -t fcal -n /fred/oz313/nextflow_kdesnos/build/releases/nextflow-25.03.1-edge-dist`
+
 ### Running with a shell script
 
 Using a shell script is recommended to run CELEBI on Ozstar/NT. An example bash script is located at `/fred/oz313/processing/celebi_scripts/run_celebi_ultimate.sh`. To run a single step use the following command with the associated option (see the next section)
