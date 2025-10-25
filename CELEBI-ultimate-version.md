@@ -26,7 +26,9 @@ where `--option` is used to run specific processing steps (see the next section)
 
 Ideally, you should use Karol Desnos's custom nextflow version to enable better logging (note that Karol's version of the launch script has a different syntax for running multiple stages of CELEBI):
 
-`sh run_celebi_ultimate_ks.sh -c 190711_ult -t fcal -n /fred/oz313/nextflow_kdesnos/build/releases/nextflow-25.03.1-edge-dist`
+`sh  celebi_scripts/run_celebi_ultimate_ks.sh -c 190711_ult -t fcal -n /fred/oz313/nextflow_kdesnos/build/releases/nextflow-25.03.1-edge-dist`
+
+You can use multiple -t options to run multiple tasks
 
 ### Running with a shell script
 
