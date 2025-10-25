@@ -28,8 +28,6 @@ Ideally, you should use Karol Desnos's custom nextflow version to enable better 
 
 `sh  celebi_scripts/run_celebi_ultimate_ks.sh -c 190711_ult -t fcal -n /fred/oz313/nextflow_kdesnos/build/releases/nextflow-25.03.1-edge-dist`
 
-You can use multiple -t options to run multiple tasks
-
 ### Running with a shell script
 
 Using a shell script is recommended to run CELEBI on Ozstar/NT. An example bash script is located at `/fred/oz313/processing/celebi_scripts/run_celebi_ultimate.sh`. To run a single step use the following command with the associated option (see the next section)
