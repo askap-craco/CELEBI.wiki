@@ -39,13 +39,13 @@ To run multiple steps make sure to include all options within ‘...’, i.e.
 `sh run_celebi_ultimate.sh [FRBname] [r (optional)] ‘--[option1] --[option2] ...’`.
 
 
-### Running with Karol Desnos's custom nextflow version to enable better logging
+### Running with Karol Desnos's custom nextflow version 
 
 It is recommended to use Karol Desnos's custom nextflow version to enable better logging. **Note that Karol's version of the launch script has a different syntax for running multiple stages of CELEBI.**
 
 To run CELEBI with Karol's version of nextflow, use
 
-`sh  celebi_scripts/run_celebi_ultimate_ks.sh -t [option] -c [FRBname]`
+`sh  celebi_scripts/run_celebi_ultimate_ks.sh -t [option] -c [FRBname] -r(optional)`
 
 and to run multiple steps include all options within '...', e.g. 'option1 option2 option3'.
 
