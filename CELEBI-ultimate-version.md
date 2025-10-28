@@ -47,7 +47,7 @@ To run CELEBI with Karol's version of nextflow, use
 
 `sh  celebi_scripts/run_celebi_ultimate_ks.sh -t [option] -c [FRBname]`
 
-and to run multiple steps include all options within '...', e.g. 'optiona1 option2 option3'.
+and to run multiple steps include all options within '...', e.g. 'option1 option2 option3'.
 
 
 ## Processing steps 
