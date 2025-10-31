@@ -47,7 +47,9 @@ To run CELEBI with Karol's version of nextflow, use
 
 `sh  celebi_scripts/run_celebi_ultimate_ks.sh -t [option] -c [FRBname] -r(should you choose to resume)`
 
-and to run multiple steps include all options within '...', e.g. 'option1 option2 option3'.
+and to run multiple steps include all options within '...', e.g. 
+
+`sh  celebi_scripts/run_celebi_ultimate_ks.sh -t 'fcal corrfrb corrfld' -c [FRBname] -r(should you choose to resume)`
 
 
 ## Processing steps 
@@ -63,8 +65,7 @@ The basic processing steps can be run individually provided that the required in
 6. Image polcal ( `--imgpcal` ): Requires outputs from Steps 1 and 2.
 7. Image field ( `--imgfld` ): Requires outputs from Steps 1 and 3.
 8. Image finder bins ( `--imgfrb` ): Requires outputs from Steps 1 and 4.
-9. Get FRB position ( `--getpos` ): Find offset corrected FRB position. Requires outputs from Steps 7 and 8.
-10. Detection beam info (`--findbeaminfo`): Find detection beam information and relative offset. Requires outputs from Steps 7 and 8. 
+9. Get FRB position ( `--getpos` ): Find offset corrected FRB position. Requires outputs from Steps 7 and 8. 
 
 11. Beamform polcal ( `--beampcal` ): Requires outputs from Steps 1 and 6.
 12. Calculate polcal solutions ( `--calcpcal` ): Requires outputs from Step 11.
