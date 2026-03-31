@@ -74,7 +74,7 @@ The basic processing steps can be run individually provided that the required in
 
 15. Estimate structure maximizing DM ( `--shrine` ): Requires outputs from Step 14.
 
-16. Matched-filter imaging ( `--mfimage` ): Requires outputs from Steps 1, 8 and 14.
+16. Matched-filter imaging ( `--mfimage` ): Requires outputs from Steps 1 and 14.
 17. FRB position from MF imaging ( `--mfpos` ): Requires outputs from Steps 7 and 16. 
 
 18. Search for additional pulses and periodicity ( `--searchpulse` ): Experimental. Requires outputs from Step 14.
