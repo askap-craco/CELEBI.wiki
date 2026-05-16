@@ -56,28 +56,28 @@ The basic processing steps can be run individually provided that the required in
 8. Image finder bins ( `--imgfrb` ): Requires outputs from Steps 1 and 4.
 9. Get FRB position ( `--getpos` ): Find offset corrected FRB position. Requires outputs from Steps 7 and 8. 
 
-11. Beamform polcal ( `--beampcal` ): Requires outputs from Steps 1 and 6.
-12. Calculate polcal solutions ( `--calcpcal` ): Requires outputs from Step 11.
-13. Beamform FRB ( `--beamfrb` ): Requires outputs from Steps 1 and 8 (if `params.usepos=false`; see later subsections).
-14. Plot FRB dynamic specs ( `--plotfrb` ): Requires outputs from Steps 12 (unless `params.nopolcal=true`) and 13.
+10. Beamform polcal ( `--beampcal` ): Requires outputs from Steps 1 and 6.
+11. Calculate polcal solutions ( `--calcpcal` ): Requires outputs from Step 10.
+12. Beamform FRB ( `--beamfrb` ): Requires outputs from Steps 1 and 8 (if `params.usepos=false`; see later subsections).
+13. Plot FRB dynamic specs ( `--plotfrb` ): Requires outputs from Steps 11 (unless `params.nopolcal=true`) and 12.
 
-15. Estimate structure maximizing DM ( `--shrine` ): Requires outputs from Step 14.
+14. Estimate structure maximizing DM ( `--shrine` ): Requires outputs from Step 13.
 
-16. Matched-filter imaging ( `--mfimage` ): Requires outputs from Steps 1 and 14.
-17. FRB position from MF imaging ( `--mfpos` ): Requires outputs from Steps 7 and 16. 
+15. Matched-filter imaging ( `--mfimage` ): Requires outputs from Steps 1 and 13.
+16. FRB position from MF imaging ( `--mfpos` ): Requires outputs from Steps 7 and 15. 
 
-18. Search for additional pulses and periodicity ( `--searchpulse` ): Experimental. Requires outputs from Step 14.
-19. Extract zoomed in voltage data around detected pulses ( `--extractpulse` ): Experimental. Requires outputs from Step 18. 
+17. Search for additional pulses and periodicity ( `--searchpulse` ): Experimental. Requires outputs from Step 13.
+18. Extract zoomed in voltage data around detected pulses ( `--extractpulse` ): Experimental. Requires outputs from Step 17. 
 
 Multiple steps can be run together if the required inputs are already present or generated as outputs of another step(s) in the current run (in which case the other step(s) will wait for the previous one(s) to finish).
 
 ### Localization
 
-All localization steps (1 through 10 in the list above) can be run together with a single option `--localize`. Please mind the `'z'`!
+All localization steps (1 through 9 in the list above) can be run together with a single option `--localize`. Please mind the `'z'`!
 
 ### Beamforming
 
-All beamforming steps (11 through 14 in the list above) can be run together with a single option `--gethtr`. It requires outputs of the localization steps (unless `params.usepos=true`; see the next subsection).
+All beamforming steps (10 through 13 in the list above) can be run together with a single option `--gethtr`. It requires outputs of the localization steps (unless `params.usepos=true`; see the next subsection).
 
 ### Beamforming with CRACO localization
 
