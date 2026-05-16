@@ -28,28 +28,17 @@ where `--option` is used to run specific processing steps (see the next section)
 
 ### Running with a shell script
 
-Using a shell script is recommended to run CELEBI on Ozstar/NT. An example bash script is located at `/fred/oz313/processing/celebi_scripts/run_celebi_ultimate.sh`. To run a single step use the following command with the associated option (see the next section)
+It is recommended to run CELEBI on Ozstar/NT with Karol Desnos's custom nextflow version to enable better logging.
 
-`sh run_celebi_ultimate.sh [FRBname] [r (optional)]  --[option]`
+The standard bash script to run CELEBI is in `/fred/oz313/processing/celebi_scripts/run_celebi_ultimate.sh` which uses Karol's custom nextflow.
 
-where the optional `r` argument forces “-resume”. 
+Command to run the standard bash script (from the processing directory):
 
-To run multiple steps make sure to include all options within ‘...’, i.e.
-
-`sh run_celebi_ultimate.sh [FRBname] [r (optional)] ‘--[option1] --[option2] ...’`.
-
-
-### Running with Karol Desnos's custom nextflow version 
-
-It is recommended to use Karol Desnos's custom nextflow version to enable better logging. **Note that Karol's version of the launch script has a different syntax for running multiple stages of CELEBI.**
-
-To run CELEBI with Karol's version of nextflow, use
-
-`sh  celebi_scripts/run_celebi_ultimate_ks.sh -t [option] -c [FRBname] -r(should you choose to resume)`
+`/fred/oz313/processing/celebi_scripts/run_celebi_ultimate.sh -t [option] -c [FRBname] -r(should you choose to resume)`
 
 and to run multiple steps include all options within '...', e.g. 
 
-`sh  celebi_scripts/run_celebi_ultimate_ks.sh -t 'fcal corrfrb corrfld' -c [FRBname] -r(should you choose to resume)`
+`/fred/oz313/processing/celebi_scripts/run_celebi_ultimate.sh -t 'fcal corrfrb corrfld' -c [FRBname] -r(should you choose to resume)`
 
 
 ## Processing steps 
