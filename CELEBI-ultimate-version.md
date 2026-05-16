@@ -41,6 +41,9 @@ and to run multiple steps include all options within '...', e.g.
 `/fred/oz313/processing/celebi_scripts/run_celebi_ultimate.sh -t 'fcal corrfrb corrfld' -c [FRBname] -r(should you choose to resume)`
 
 
+#### Running with a shell script
+
+
 ## Processing steps 
 
 The basic processing steps can be run individually provided that the required inputs are already available (which may be outputs of other steps). To run an individual step pass the associated keyword from the following list as a command line argument.
