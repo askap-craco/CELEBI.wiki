@@ -46,13 +46,20 @@ and to run multiple steps include all options within '...', e.g.
 CELEBI is a grass and psychic type pokemon and can perform both grass type and psychic attacks. CELEBI performs an attack if the keyword is specified as an `option` in the `-t' argument. Attacks cannot be combined with other attacks or other options. Using CELEBI's attacks is not advised for inexperienced trainers. Extreme caution is recommended while using psychic attacks; things may go completely out of control.
 
 **Grass type attacks:**
+
 `magical_leaf` : Equivalent to `--fcal --corrpcal --imgpcal --beampcal --calcpcal`
+
 `leaf_storm` : Equivalent to `--fcal --corrfld --imgfld --corrpcal --imgpcal`
+
 `charge_beam` : Equivalent to `--beamfrb --plotfrb`
+
 `hyper_beam` : Equivalent to `--beampcal --beamfrb --calcpcal --plotfrb`  
+
   
 **Psychic attacks:**
+
 `confusion` : Equivalent to `--mfimage --mfpos`
+
 `psychic` : Equivalent to `--fcal --corrpcal --imgpcal --beampcal --calcpcal --corrfld --imgfld --beamfrb --plotfrb`
 
 
